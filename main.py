@@ -1,9 +1,10 @@
 import os
 
 # Roast of a real mess every dev recognises: a 900-line utils.py that
-# imports itself and still carries a TODO from 2019. The punchline turns
-# on the author of that TODO being the speaker, who has given up.
-ROAST = "Our utils.py is 900 lines, imports itself, and still carries a TODO from 2019 promising someone will clean it up later \u2014 that someone was me, and I quit."
+# imports itself and still carries a TODO from 2019. Revised punchline:
+# the TODO's author is the speaker, and the cleanup never happened
+# because the author quit instead — the confession is the joke.
+ROAST = "Our 900-line utils.py imports itself, and the TODO from 2019 promising someone will clean it up later was written by me \u2014 I quit instead."
 
 def main():
     if not (1 <= len(ROAST) <= 180) or "\n" in ROAST or not ROAST.strip():
